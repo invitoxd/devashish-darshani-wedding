@@ -4,125 +4,447 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Devashish & Darshani | A Wedding in Kashi</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#f5e9d1;color:#702c2c;font-family:Georgia,serif}
-.hero{
-min-height:100vh;
-display:flex;
-align-items:center;
-justify-content:center;
-text-align:center;
-padding:30px;
-background:
-linear-gradient(#54251b55,#54251b44),
-url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1600') center/cover;
+* {
+  box-sizing: border-box;
 }
-.card{
-background:#f9efdceF;
-border:5px double #b88b48;
-outline:1px solid #b88b48;
-outline-offset:8px;
-padding:55px 25px;
-max-width:650px;
-width:100%;
+
+html {
+  scroll-behavior: smooth;
 }
-.small{letter-spacing:5px;font-size:11px}
-h1{
-font-family:'Cormorant Garamond',serif;
-font-size:clamp(45px,9vw,85px);
-font-weight:400;
-line-height:1;
-margin:30px 0;
+
+body {
+  margin: 0;
+  background: #f5e9d1;
+  color: #702c2c;
+  font-family: Georgia, serif;
 }
-h1 span{color:#b58a43;font-style:italic}
-.subtitle{font-size:19px;font-style:italic}
-button{
-margin-top:35px;
-padding:15px 28px;
-background:#762e32;
-border:1px solid #c49a54;
-color:#fff3db;
-letter-spacing:3px;
-cursor:pointer;
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+  background:
+    linear-gradient(#54251b66, #54251b55),
+    url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1600')
+    center/cover;
 }
-#invitation{display:none}
-#doors{font-size:50px;margin:20px}
-.ornament{color:#b58a43;font-size:25px;margin:20px}
-section{padding:75px 20px;text-align:center}
-h2{font-size:45px;font-weight:400}
-.events{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
-.event{background:#fff8e9;border:1px solid #c7a66e;padding:30px;width:270px}
-footer{background:#642b30;color:#fff0d5;padding:45px;text-align:center}
+
+.card {
+  background: #f9efdceF;
+  border: 5px double #b88b48;
+  outline: 1px solid #b88b48;
+  outline-offset: 8px;
+  padding: 55px 25px;
+  max-width: 650px;
+  width: 100%;
+}
+
+.small {
+  letter-spacing: 5px;
+  font-size: 11px;
+}
+
+h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(45px, 9vw, 85px);
+  font-weight: 400;
+  line-height: 1;
+  margin: 30px 0;
+}
+
+h1 span {
+  color: #b58a43;
+  font-style: italic;
+}
+
+.subtitle {
+  font-size: 19px;
+  font-style: italic;
+}
+
+button {
+  margin-top: 35px;
+  padding: 15px 28px;
+  background: #762e32;
+  border: 1px solid #c49a54;
+  color: #fff3db;
+  letter-spacing: 3px;
+  cursor: pointer;
+  font-family: Georgia, serif;
+}
+
+button:hover {
+  background: #572126;
+}
+
+#invitation {
+  display: none;
+}
+
+section {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 45px;
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.ornament {
+  color: #b58a43;
+  font-size: 25px;
+  margin: 20px;
+}
+
+.intro {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.celebrations {
+  background: #efe0c3;
+}
+
+.day-container {
+  max-width: 1050px;
+  margin: 45px auto 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  text-align: left;
+}
+
+.day-card {
+  background: #fff8e9;
+  border: 1px solid #c7a66e;
+  padding: 30px 25px;
+  box-shadow: 0 5px 18px #6b442010;
+}
+
+.day-heading {
+  text-align: center;
+  border-bottom: 1px solid #d8bd8c;
+  padding-bottom: 20px;
+  margin-bottom: 20px;
+}
+
+.day-heading h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 34px;
+  font-weight: 500;
+  margin: 8px 0;
+}
+
+.day-heading p {
+  color: #a17b3f;
+  letter-spacing: 3px;
+  font-size: 12px;
+}
+
+.event-row {
+  display: flex;
+  gap: 15px;
+  padding: 17px 0;
+  border-bottom: 1px solid #eadcc2;
+}
+
+.event-row:last-child {
+  border-bottom: none;
+}
+
+.event-time {
+  min-width: 78px;
+  color: #a17b3f;
+  font-size: 14px;
+  font-weight: bold;
+  padding-top: 4px;
+}
+
+.event-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 23px;
+  line-height: 1.2;
+  color: #702c2c;
+}
+
+.event-venue {
+  font-size: 13px;
+  color: #8a7357;
+  margin-top: 7px;
+  font-style: italic;
+}
+
+.details {
+  padding: 75px 20px;
+}
+
+.details p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+footer {
+  background: #642b30;
+  color: #fff0d5;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+footer h2 {
+  font-size: 40px;
+}
+
+footer p {
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .day-container {
+    grid-template-columns: 1fr;
+  }
+
+  section {
+    padding: 60px 16px;
+  }
+
+  .day-card {
+    padding: 25px 18px;
+  }
+
+  h2 {
+    font-size: 38px;
+  }
+}
 </style>
 </head>
+
 <body>
 
+<!-- OPENING INVITATION -->
+
 <div class="hero">
-<div class="card">
-<div class="small">✧ HAR HAR MAHADEV ✧</div>
-<div id="doors">🚪</div>
-<div class="small">A WEDDING IN KASHI</div>
-<h1>Devashish <span>&</span><br>Darshani</h1>
-<div class="ornament">❀ ❖ ❀</div>
-<div class="subtitle">Two souls. One beautiful beginning.</div>
-<button onclick="enter()">OPEN INVITATION</button>
+  <div class="card">
+    <div class="small">✧ HAR HAR MAHADEV ✧</div>
+
+    <div style="font-size:50px; margin:20px;">🚪</div>
+
+    <div class="small">A WEDDING IN KASHI</div>
+
+    <h1>
+      Devashish <span>&</span><br>
+      Darshani
+    </h1>
+
+    <div class="ornament">❀ ❖ ❀</div>
+
+    <div class="subtitle">
+      Two souls. One beautiful beginning.
+    </div>
+
+    <button onclick="enter()">
+      OPEN INVITATION
+    </button>
+  </div>
 </div>
-</div>
+
+
+<!-- INVITATION CONTENT -->
 
 <div id="invitation">
-<section>
-<div class="small">WELCOME TO VARANASI</div>
-<h2>A Wedding in Kashi</h2>
-<div class="ornament">❀ ❖ ❀</div>
-<p>Where the sacred Ganga flows and traditions live forever,</p>
-<p>we invite you to celebrate the union of</p>
-<h2>Devashish & Darshani</h2>
-</section>
 
-<section>
-<div class="small">THE WEDDING FESTIVITIES</div>
-<h2>Our Celebrations</h2>
-<div class="events">
-<div class="event">
-<h2>Kashi Ki Haldi</h2>
-<p>Sunshine & Shenanigans</p>
-<p>Theme: Orange Hues</p>
-</div>
-<div class="event">
-<h2>Sangeet & Cocktail</h2>
-<p>Lights, Music & Magic</p>
-<p>Theme: Sequins & Sparkle</p>
-</div>
-<div class="event">
-<h2>Baraat & Pheras</h2>
-<p>The Grand Vows</p>
-<p>Theme: Royal Traditionals</p>
-</div>
-</div>
-</section>
+  <!-- WELCOME -->
 
-<section>
-<div class="small">JOIN US IN KASHI</div>
-<h2>Wedding Details</h2>
-<p>27–28 January</p>
-<p>Taj Varanasi</p>
-</section>
+  <section>
+    <div class="small">WELCOME TO VARANASI</div>
 
-<footer>
-<h2>Devashish & Darshani</h2>
-<p>With love, in the heart of Kashi.</p>
-<p>✧ Har Har Mahadev ✧</p>
-</footer>
+    <h2>A Wedding in Kashi</h2>
+
+    <div class="ornament">❀ ❖ ❀</div>
+
+    <div class="intro">
+      <p>
+        Where the sacred Ganga flows and traditions live forever,
+      </p>
+
+      <p>
+        we invite you to celebrate the union of
+      </p>
+
+      <h2>Devashish & Darshani</h2>
+
+      <p>
+        Two families, two hearts, and a beautiful new beginning
+        in the timeless city of Kashi.
+      </p>
+    </div>
+  </section>
+
+
+  <!-- WEDDING CELEBRATIONS -->
+
+  <section class="celebrations">
+
+    <div class="small">THE WEDDING FESTIVITIES</div>
+
+    <h2>Wedding Celebrations</h2>
+
+    <div class="ornament">❀ ❖ ❀</div>
+
+    <div class="day-container">
+
+      <!-- DAY ONE -->
+
+      <div class="day-card">
+
+        <div class="day-heading">
+          <p>DAY ONE</p>
+          <h3>27 January</h3>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">1:30 PM</div>
+          <div>
+            <div class="event-name">Kashi Ki Haldi</div>
+            <div class="event-venue">Gulab Bagh</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">8:00 PM</div>
+          <div>
+            <div class="event-name">Sangeet & Cocktail</div>
+            <div class="event-venue">Darbar Hall</div>
+          </div>
+        </div>
+
+      </div>
+
+
+      <!-- DAY TWO -->
+
+      <div class="day-card">
+
+        <div class="day-heading">
+          <p>DAY TWO</p>
+          <h3>28 January</h3>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">10:00 AM</div>
+          <div>
+            <div class="event-name">Chooda Ceremony</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">10:00 AM</div>
+          <div>
+            <div class="event-name">Mandha Ceremony</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">2:00 PM</div>
+          <div>
+            <div class="event-name">Sehrabandi</div>
+            <div class="event-venue">Herb Garden</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">3:00 PM</div>
+          <div>
+            <div class="event-name">Baraat</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">5:00 PM</div>
+          <div>
+            <div class="event-name">Jaimala</div>
+            <div class="event-venue">Peacock Lawns</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">7:00 PM</div>
+          <div>
+            <div class="event-name">Pheras</div>
+            <div class="event-venue">Peacock Lawns</div>
+          </div>
+        </div>
+
+        <div class="event-row">
+          <div class="event-time">8:00 PM</div>
+          <div>
+            <div class="event-name">Reception</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- WEDDING DETAILS -->
+
+  <section class="details">
+
+    <div class="small">JOIN US IN KASHI</div>
+
+    <h2>Wedding Details</h2>
+
+    <div class="ornament">❀ ❖ ❀</div>
+
+    <p>27 – 28 January</p>
+
+    <p>
+      We look forward to celebrating these special moments
+      with you.
+    </p>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <h2>Devashish & Darshani</h2>
+
+    <p>With love, in the heart of Kashi.</p>
+
+    <p>✧ Har Har Mahadev ✧</p>
+
+  </footer>
+
 </div>
+
 
 <script>
-function enter(){
-document.getElementById('invitation').style.display='block';
-document.getElementById('invitation').scrollIntoView({behavior:'smooth'});
+function enter() {
+  document.getElementById('invitation').style.display = 'block';
+
+  document.getElementById('invitation').scrollIntoView({
+    behavior: 'smooth'
+  });
 }
 </script>
+
 </body>
 </html>
