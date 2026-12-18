@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Devashish & Darshani | A Wedding in Kashi</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5e9d1;color:#702c2c;font-family:Georgia,serif}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:30px;
+background:
+linear-gradient(#54251b55,#54251b44),
+url('https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1600') center/cover;
+}
+.card{
+background:#f9efdceF;
+border:5px double #b88b48;
+outline:1px solid #b88b48;
+outline-offset:8px;
+padding:55px 25px;
+max-width:650px;
+width:100%;
+}
+.small{letter-spacing:5px;font-size:11px}
+h1{
+font-family:'Cormorant Garamond',serif;
+font-size:clamp(45px,9vw,85px);
+font-weight:400;
+line-height:1;
+margin:30px 0;
+}
+h1 span{color:#b58a43;font-style:italic}
+.subtitle{font-size:19px;font-style:italic}
+button{
+margin-top:35px;
+padding:15px 28px;
+background:#762e32;
+border:1px solid #c49a54;
+color:#fff3db;
+letter-spacing:3px;
+cursor:pointer;
+}
+#invitation{display:none}
+#doors{font-size:50px;margin:20px}
+.ornament{color:#b58a43;font-size:25px;margin:20px}
+section{padding:75px 20px;text-align:center}
+h2{font-size:45px;font-weight:400}
+.events{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}
+.event{background:#fff8e9;border:1px solid #c7a66e;padding:30px;width:270px}
+footer{background:#642b30;color:#fff0d5;padding:45px;text-align:center}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="card">
+<div class="small">✧ HAR HAR MAHADEV ✧</div>
+<div id="doors">🚪</div>
+<div class="small">A WEDDING IN KASHI</div>
+<h1>Devashish <span>&</span><br>Darshani</h1>
+<div class="ornament">❀ ❖ ❀</div>
+<div class="subtitle">Two souls. One beautiful beginning.</div>
+<button onclick="enter()">OPEN INVITATION</button>
+</div>
+</div>
+
+<div id="invitation">
+<section>
+<div class="small">WELCOME TO VARANASI</div>
+<h2>A Wedding in Kashi</h2>
+<div class="ornament">❀ ❖ ❀</div>
+<p>Where the sacred Ganga flows and traditions live forever,</p>
+<p>we invite you to celebrate the union of</p>
+<h2>Devashish & Darshani</h2>
+</section>
+
+<section>
+<div class="small">THE WEDDING FESTIVITIES</div>
+<h2>Our Celebrations</h2>
+<div class="events">
+<div class="event">
+<h2>Kashi Ki Haldi</h2>
+<p>Sunshine & Shenanigans</p>
+<p>Theme: Orange Hues</p>
+</div>
+<div class="event">
+<h2>Sangeet & Cocktail</h2>
+<p>Lights, Music & Magic</p>
+<p>Theme: Sequins & Sparkle</p>
+</div>
+<div class="event">
+<h2>Baraat & Pheras</h2>
+<p>The Grand Vows</p>
+<p>Theme: Royal Traditionals</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="small">JOIN US IN KASHI</div>
+<h2>Wedding Details</h2>
+<p>27–28 January</p>
+<p>Taj Varanasi</p>
+</section>
+
+<footer>
+<h2>Devashish & Darshani</h2>
+<p>With love, in the heart of Kashi.</p>
+<p>✧ Har Har Mahadev ✧</p>
+</footer>
+</div>
+
+<script>
+function enter(){
+document.getElementById('invitation').style.display='block';
+document.getElementById('invitation').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
