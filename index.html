@@ -402,6 +402,8 @@ const own=new Image();own.onload=()=>{boat.setAttribute('href','boat.png');boat.
 const day=i=>(i<2?'27':'28')+' January 2027';
 // label position beside each diya: left %, middle %, width %
 const at=[[68,37,30],[2,44.4,30],[66,53.5,31],[1,62.6,30],[68,71.7,31],[1,80.7,30],[64,89.7,31]];
+// load popup pictures early, so the popup opens at its final size
+const pics=C.map(c=>{const g=new Image();g.src=c[3]+'.png';return g});
 const done=new Set();let open=0,review=false;
 function revisit(i){if(busy||$('show').open)return;review=true;reveal(i)}
 function tag(i){
@@ -420,7 +422,7 @@ function reveal(i){
   $('when').textContent=day(i);
   $('what').textContent=name;
   $('meta').textContent=venue?time+', '+venue:time;
-  const g=new Image();g.alt=name;g.onerror=()=>g.remove();g.src=file+'.png';$('art').replaceChildren(g);
+  const g=pics[i];g.alt=name;if(g.complete&&!g.naturalWidth)$('art').replaceChildren();else{g.onerror=()=>g.remove();$('art').replaceChildren(g)}
   $('show').showModal();
 }
 function sail(i){
